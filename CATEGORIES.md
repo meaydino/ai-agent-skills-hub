@@ -1,6 +1,6 @@
 # 📚 Kategori Kataloğu (CATEGORIES)
 
-Bu belge, AI coding agent ekosistemindeki yüksek etkili skill, kural (rule), workflow, hafıza (memory) ve MCP sunucusu repolarını **8 ana mühendislik kategorisinde** detaylandırır. Her girişte desteklenen araçlar, temel odak noktası ve öne çıkan alt skill/modüller yer alır.
+Bu belge, AI coding agent ekosistemindeki yüksek etkili skill, kural (rule), workflow, hafıza (memory) ve MCP sunucusu repolarını **9 ana mühendislik kategorisinde** detaylandırır. Her girişte desteklenen araçlar, temel odak noktası ve öne çıkan alt skill/modüller yer alır.
 
 > ⬅️ Ana sayfaya dönmek için: [README.md](./README.md) | 🛠️ Kurulum yolları için: [install-guide.md](./install-guide.md)
 
@@ -16,6 +16,7 @@ Bu belge, AI coding agent ekosistemindeki yüksek etkili skill, kural (rule), wo
 6. [Güvenlik & Kod Denetimi](#6-güvenlik--kod-denetimi)
 7. [Bağlam (Context), Hafıza (Memory) & Token Optimizasyonu](#7-bağlam-context-hafıza-memory--token-optimizasyonu)
 8. [Harici Araç & MCP Entegrasyonları](#8-harici-araç--mcp-entegrasyonları)
+9. [Startup Ürün Doğrulama, Sentetik Kullanıcı & Çoklu-Persona Testi](#9-startup-ürün-doğrulama-sentetik-kullanıcı--çoklu-persona-testi)
 
 ---
 
@@ -70,6 +71,18 @@ Birden fazla disiplini kapsayan resmi skill paketleri, açık `SKILL.md` standar
 - **Desteklenen Araçlar:** Claude Code
 - **Açıklama:** Slash command'ler, `CLAUDE.md` şablonları, hook örnekleri ve üçüncü parti eklentiler için referans topluluk dizini.
 
+### [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+- **Desteklenen Araçlar:** Claude Code, Cursor, Gemini CLI, Antigravity, Codex
+- **Açıklama:** Üretim seviyesi mühendislik uygulamalarını, performans optimizasyonlarını ve temiz kod pratiklerini çapraz uyumlu `SKILL.md` paketleri olarak sunan popüler koleksiyon.
+
+### [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+- **Desteklenen Araçlar:** Claude Code
+- **Açıklama:** Reddit ve geliştirici topluluklarında sıkça referans gösterilen; özel komutlar, hook mimarisi, alt-agent (subagent) yönetimi ve pratik iş akışlarını örnekleyen kapsamlı rehber deposu.
+
+### [sanjeed5/awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc)
+- **Desteklenen Araçlar:** Cursor IDE (`.cursor/rules/*.mdc`)
+- **Açıklama:** Eski `.cursorrules` yerine modern, kapsam-bazlı (glob-scoped) `.mdc` kurallarına odaklanan; Clean Code, DDD ve dil/framework bazlı modüler kural koleksiyonu.
+
 ### [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) & [openai/codex](https://github.com/openai/codex)
 - **Desteklenen Araçlar:** Gemini CLI, OpenAI Codex CLI
 - **Açıklama:** İki büyük açık kaynaklı terminal coding agent'ı. Her ikisi de proje kökünde talimat dosyalarını (`GEMINI.md`, `AGENTS.md`), MCP sunucularını ve açık `SKILL.md` paketlerini yerel olarak destekler.
@@ -108,6 +121,20 @@ Kod yazmadan önce tasarım, spesifikasyon, test odaklı geliştirme (RED → GR
 ### [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master)
 - **Desteklenen Araçlar:** Cursor, Claude Code, Windsurf, Roo Code
 - **Açıklama:** PRD dosyalarını bağımlılık grafiği içeren alt görevlere bölen, karmaşıklık analizi yapan ve agent'ın sıradaki görevi bağlam kaybetmeden ilerletmesini sağlayan MCP & CLI sistemi.
+
+### [garrytan/gstack](https://github.com/garrytan/gstack)
+- **Desteklenen Araçlar:** Claude Code, Codex
+- **Açıklama:** Y Combinator CEO'su Garry Tan tarafından geliştirilen; ürün fikrinden canlıya almaya kadar tüm teslimat döngüsünü yapılandıran görüşlü (opinionated) mühendislik skill ve komut seti.
+- **Öne Çıkan Komutlar:** `/office-hours` (problem çerçeveleme), `/plan-ceo-review` & `/plan-eng-review` (plan/mimari baskı testi), `/review` (kod inceleme), `/qa` (otomatik tarayıcı QA).
+
+### [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done)
+- **Desteklenen Araçlar:** Claude Code, Codex
+- **Açıklama:** Uzun geliştirme oturumlarında ortaya çıkan **bağlam çürümesini (context rot)** önlemek için tasarlanmış hafif spec-driven geliştirme ve meta-prompting sistemi.
+- **Öne Çıkan Yaklaşım:** Büyük görevleri fazlara ve yol haritalarına böler; ağır uygulama işlerini taze bağlam penceresine sahip izole alt-agent'lara devrederek ana oturumu temiz tutar.
+
+### [dadbodgeoff/drift](https://github.com/dadbodgeoff/drift)
+- **Desteklenen Araçlar:** CLI & MCP (Cursor, Claude Code, Antigravity)
+- **Açıklama:** Mevcut kod tabanını tarayarak 150'den fazla proje-özgü mimari kalıbı ve hata yönetimi stilini çıkarır; agent'ın proje konvansiyonlarından sapmasını (AI drift) önleyen yapılandırılmış bağlam sunar.
 
 ### [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) *(TDD & Kalite Modülleri)*
 - **Öne Çıkan Skill'ler:** `tdd-workflow` (%80+ kapsama hedefi), `code-review` (önem derecesine göre bulgu raporlama), `eval-harness` (Eval-Driven Development ve `pass@k` metrikleri).
@@ -280,6 +307,20 @@ Uzun oturumlarda bağlam taşmasını (context rot) önleyen, token maliyetini d
 - **Desteklenen Araçlar:** Cursor, Cline, Antigravity, Claude Code
 - **Açıklama:** Depo içinde yapılandırılmış bir `memory-bank/` klasörü (`projectbrief.md`, `systemPatterns.md`, `techContext.md`, `activeContext.md`, `progress.md`) tutarak agent'ın her oturum başında proje bağlamını tutarlı biçimde yeniden kurmasını sağlayan popüler hafıza deseni.
 
+### [steveyegge/beads](https://github.com/steveyegge/beads)
+- **Desteklenen Araçlar:** Claude Code, Cursor, Codex, MCP
+- **Açıklama:** Steve Yegge tarafından doğrudan AI coding agent'lar için geliştirilmiş, bağımlılık grafiği (dependency graph) destekli görev takipçisi ve kalıcı hafıza sistemi.
+- **Öne Çıkan Özellikler:** Oturum sıkıştırması (compaction) sonrası agent'ların önceki kararları unutup kodu bozmasını ("compaction regression loop") önleyen hiyerarşik görev ve karar defteri.
+
+### [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+- **Desteklenen Araçlar:** Claude Code, Codex, MCP
+- **Açıklama:** Tek oturumlu coding agent'ları paralel çalışan çoklu-agent sürülerine (swarm) dönüştüren açık kaynak orkestrasyon ve kalıcı hafıza platformu.
+- **Öne Çıkan Özellikler:** Yerel vektör/SQLite tabanlı kalıcı hafıza (`AgentDB`), MCP sunucu entegrasyonu ve akıllı görev yönlendirmeyle token/maliyet optimizasyonu.
+
+### [coleam00/context-engineering-intro](https://github.com/coleam00/context-engineering-intro)
+- **Desteklenen Araçlar:** Claude Code, Cursor, Çoklu Agent
+- **Açıklama:** "Doğru bilgiyi doğru zamanda bağlam penceresine verme" disiplini olan **Context Engineering** için katmanlı kural, şablon ve çalışma zamanı bağlamı başlangıç rehberi.
+
 ---
 
 ## 8. Harici Araç & MCP Entegrasyonları
@@ -306,3 +347,36 @@ Agent'ı GitHub, tarayıcı, veritabanı, güncel dokümantasyon, Slack ve otoma
 ### [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) & [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)
 - **Desteklenen Araçlar:** Tüm MCP Destekli Agent'lar
 - **Açıklama:** `awesome-mcp-servers`, Slack, Linear, Notion, PostgreSQL, Redis, AWS, Sentry, Jira ve yüzlerce SaaS/veritabanı entegrasyonunu kategorize eden en büyük topluluk kataloğudur. `best-of-mcp-servers` ise otomatik kalite skoru ve yıldız metrikleriyle sıralı liste sunar.
+
+---
+
+## 9. Startup Ürün Doğrulama, Sentetik Kullanıcı & Çoklu-Persona Testi
+
+Startup fikirlerini, landing page'leri, fiyatlandırma sayfalarını ve yeni ürün akışlarını canlıya almadan önce onlarca veya binlerce farklı yapay zekâ personasına (sabırsız alıcı, ilk kez kullanan, şüpheci yatırımcı, erişilebilirlik ihtiyacı olan kullanıcı vb.) test ettirmek için kullanılan simülasyon motorları ve agent skill'leri.
+
+### [666ghj/MiroFish](https://github.com/666ghj/MiroFish)
+- **Desteklenen Araçlar:** Çoklu-Agent Sürü (Swarm) Simülasyon Motoru
+- **Açıklama:** OASIS altyapısı üzerine kurulu, binlerce kalıcı hafızalı AI agent'ı (persona) aynı anda koşturarak ürün lansmanı, pazar tepkisi, fiyatlandırma ve kamuoyu senaryolarını simüle eden viral açık kaynak motor.
+- **Öne Çıkan Kullanım:** Bir ürün duyurusu, yeni özellik veya iş modeli değişikliğini gerçek verilerle besleyip farklı kitle segmentlerinin olası tepkilerini önceden görmek.
+
+### [microsoft/TinyTroupe](https://github.com/microsoft/TinyTroupe)
+- **Desteklenen Araçlar:** Python / LLM Multi-Agent Persona Kütüphanesi
+- **Açıklama:** Microsoft Research tarafından geliştirilen; belirli demografi, meslek, hedef ve kişilik özelliklerine sahip `TinyPerson` agent'larını sanal odak gruplarında (`TinyWorld`) bir araya getiren simülasyon aracı.
+- **Öne Çıkan Kullanım:** Startup kavram doğrulama, odak grubu (focus group) mülakatları, reklam/landing page metni A/B testi ve yazılım/chatbot stres testi.
+
+### [camel-ai/oasis](https://github.com/camel-ai/oasis)
+- **Desteklenen Araçlar:** Açık Kaynak Sosyal Etkileşim Simülatörü (Python)
+- **Açıklama:** *Open Agent Social Interaction Simulations*. 1 milyona kadar agent'ı destekleyen ölçeklenebilir mimarisiyle Reddit/X benzeri sosyal ortamlarda fikir yayılımını, viraliteyi ve grup dinamiklerini simüle eder (`MiroFish`'in temel motorudur).
+
+### [langwatch/scenario](https://github.com/langwatch/scenario)
+- **Desteklenen Araçlar:** Python, TypeScript, AI Agent & Uygulama Test Çatısı
+- **Açıklama:** Klasik sabit E2E testleri yerine, gerçek kullanıcı gibi davranan sentetik kullanıcı agent'ları (user simulator agents) oluşturarak uygulamanızı veya AI ürününüzü çok adımlı senaryolarda uçtan uca test eden çerçeve.
+
+### [travisseh/synthetic-user-feedback](https://github.com/travisseh/synthetic-user-feedback)
+- **Desteklenen Araçlar:** Claude Code (`SKILL.md` + Tarayıcı Otomasyonu / Playwright MCP)
+- **Açıklama:** Farklı demografik ve davranışsal profillere sahip sentetik kullanıcı personalarının web uygulamanızı canlı tarayıcıda gezmesini, takıldıkları UX/dönüşüm (conversion) engellerini anlatmasını ve yapılandırılmış sürtünme (friction) raporu üretmesini sağlayan Claude Code skill'i.
+
+### [garrytan/gstack](https://github.com/garrytan/gstack) *(Startup Doğrulama & Tarayıcı QA Modülleri)*
+- **Öne Çıkan Komutlar:** `/office-hours` (startup problem/çözüm sorgulaması), `/plan-ceo-review` (ürün ve pazar perspektifinden plan baskı testi) ve `/qa` (otomatik tarayıcı kullanıcı testi).
+
+> ⚠️ **Küratör Notu:** Sentetik kullanıcı ve çoklu-persona testleri; bozuk akışları, belirsiz metinleri ve iç çelişkileri hızla yakalamak için mükemmeldir ancak gerçek müşteri görüşmelerinin (customer discovery) yerini tek başına tutmaz. Paralel persona sayısını artırırken token/maliyet sınırını kontrol altında tutmanız önerilir.
