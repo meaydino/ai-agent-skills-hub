@@ -1,0 +1,4 @@
+# Local maintainer scripts (not published to GitHub)
+scripts/update-stars.py
+scripts/__pycache__/
+*.pyc
