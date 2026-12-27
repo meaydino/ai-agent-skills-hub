@@ -27,7 +27,7 @@
 Modern AI coding agent'ları artık yalnızca kod tamamlama araçları değil; planlama, test yazma, güvenlik denetimi, veritabanı migrasyonu ve tarayıcı otomasyonu yürüten otonom mühendislik yardımcılarıdır. Ancak bu yetenekler onlarca farklı GitHub reposuna, IDE kural formatına (`.cursorrules`, `.mdc`, `CLAUDE.md`, `GEMINI.md`, `AGENTS.md`, `SKILL.md`) ve MCP sunucusuna dağılmış durumdadır.
 
 Bu hub:
-1. **50+ doğrulanmış ve aktif açık kaynak repoyu** 9 temel mühendislik kategorisinde gruplar.
+1. **80+ doğrulanmış ve aktif açık kaynak repoyu** 15 temel ve niş mühendislik kategorisinde gruplar.
 2. Her deponun **öne çıkan alt skill paketlerini** ve kullanım senaryolarını detaylandırır ([CATEGORIES.md](./CATEGORIES.md)).
 3. **Antigravity, Claude Code, Cursor, Gemini CLI ve Codex** için proje bazlı ve global kurulum yollarını belgeler ([install-guide.md](./install-guide.md)).
 4. **Bağlam kirliliğini (context bloat)** önlemek için minimal, proje odaklı skill seti oluşturma stratejileri sunar.
@@ -38,25 +38,40 @@ Bu hub:
 
 | Repo | Yıldız | Desteklenen Araçlar | Temel Amaç |
 | :--- | :---: | :--- | :--- |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | ~359k | Claude Code, Cursor, Codex, Antigravity | TypeScript, mühendislik disiplini ve yüksek kaliteli çıktı odaklı topluluk skill koleksiyonu |
 | [obra/superpowers](https://github.com/obra/superpowers) | ~340k | Claude Code, Cursor, Codex, Antigravity | TDD, sistematik hata ayıklama, planlama ve doğrulama odaklı agent metodolojisi ve skill çerçevesi |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ~277k | Çoklu Araç / MCP | Web araması, MCP ve sürekli yerel öğrenme (continuous learning) destekli uyarlanabilir araştırma ajanı |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ~225k | Tüm AI Ajanlar / API & MCP | Web sitelerini LLM ve ajanlar için temiz Markdown ve yapılandırılmış veriye dönüştüren tarama motoru |
 | [anthropics/skills](https://github.com/anthropics/skills) | ~213k | Claude Code, Antigravity, Codex, Çoklu Araç | Anthropic'in resmi `SKILL.md` koleksiyonu (belge işleme, `frontend-design`, `mcp-builder`, `skill-creator`) |
 | [github/spec-kit](https://github.com/github/spec-kit) | ~156k | Copilot, Claude Code, Cursor, Gemini CLI | GitHub'ın resmi Spec-Driven Development (SDD) araç seti (`constitution`, `specify`, `plan`, `tasks`) |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | ~146k | Claude Code, Codex | Ürün planlama, mimari inceleme, tarayıcı QA ve dağıtım döngüsü için görüşlü (opinionated) mühendislik skill seti |
 | [openai/codex](https://github.com/openai/codex) | ~140k | OpenAI Codex CLI | OpenAI'nin açık kaynak terminal coding agent'ı; `AGENTS.md` ve yerel `.agents/skills/` standardı |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ~127k | Claude Code, Cursor, Gemini CLI, Antigravity | Üretim seviyesi web mühendisliği, performans ve yazılım kalitesi için çapraz uyumlu skill koleksiyonu |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | ~128k | Python / Multi-Agent | Finansal analiz, piyasa duyarlılığı ve alım-satım stratejileri için çoklu-ajan finansal araştırma çerçevesi |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | ~125k | Python / Tarayıcı Otomasyonu | Yapay zekâ ajanlarının gerçek web tarayıcılarını otonom olarak kullanmasını sağlayan açık kaynak motor |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | ~124k | Claude Code, Çoklu Agent | Oturum geçmişini sıkıştırıp sonraki oturumlara kalıcı bağlam (persistent memory) enjekte eden eklenti |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | ~110k | Gemini CLI | Google'ın açık kaynak terminal agent'ı; `GEMINI.md`, MCP ve uzantı/skill ekosistemi |
 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) *(ayna: [worldflowai/everything-claude-code](https://github.com/worldflowai/everything-claude-code))* | ~100k+ | Claude Code, Antigravity, Cursor, Codex | Üretim seviyesi agent harness: skill'ler, alt-agent'lar, hook'lar, `strategic-compact` ve güvenlik kuralları |
 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | ~99k | Tüm MCP Destekli Agent'lar | Veritabanı, bulut, Slack, GitHub ve otomasyon için en geniş topluluk MCP sunucuları dizini |
+| [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) | ~97k | Otonom SWE Ajanı / Sandbox | Uçtan uca kod yazan, terminal çalıştıran ve PR üreten açık kaynak otonom yazılım mühendisliği platformu |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | ~89k | Python / LLM Web Crawler | LLM dostu, yüksek hızlı, açık kaynak web tarama ve yapılandırılmış içerik çıkarma aracı |
 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | ~89k | Çoklu-Agent Simülasyon Motoru | Binlerce kalıcı hafızalı persona agent ile pazar tepkisi, ürün lansmanı ve kitle davranışı simülasyonu |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ~87k | Python / Deep Research Harness | ByteDance'in çoklu alt-ajan, hafıza ve sandbox destekli derin araştırma ve süper-ajan çatısı |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | ~85k | Claude Code, Codex, MCP | Çoklu-agent sürü (swarm) orkestrasyonu, yerel vektör/SQLite kalıcı hafıza (`AgentDB`) ve MCP platformu |
 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ~82k | Claude Code, Antigravity, Codex | Kategorize edilmiş en popüler topluluk Claude & agent skill kürasyon listesi |
 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | ~76k | Claude Code | İş akışları, özel komutlar, hook mimarisi ve alt-agent yönetimi için topluluk referans rehberi |
+| [cline/cline](https://github.com/cline/cline) | ~72k | VS Code / MCP | IDE içinde dosya düzenleyen, komut çalıştıran ve tarayıcı kullanan açık kaynak otonom kodlama ajanı |
 | [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | ~64k | Claude Code, Codex | Bağlam çürümesini (context rot) önlemek için izole alt-agent'larla çalışan spec-driven geliştirme sistemi |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ~62k | Python / Multi-Agent Framework | Rol tabanlı ajan ekipleri (`Crews`), deterministik iş akışları (`Flows`) ve MCP destekli orkestrasyon çatısı |
+| [microsoft/autogen](https://github.com/microsoft/autogen) | ~62k | Python / .NET Multi-Agent | Microsoft'un olay güdümlü (event-driven) çoklu-ajan konuşma ve görev orkestrasyon framework'ü |
 | [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | ~55k | Antigravity, Claude Code, Cursor, Gemini CLI | 900+ skill barındıran devasa koleksiyon ve tek komutla kurulum sağlayan `npx` CLI aracı |
+| [Aider-AI/aider](https://github.com/Aider-AI/aider) | ~51k | Terminal / Git | Git entegreli, çoklu model destekli en köklü açık kaynak terminal AI pair programming aracı |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ~47k | Python / TypeScript | Durumlu (stateful), döngüsel grafik tabanlı üretim seviyesi çoklu-ajan orkestrasyon kütüphanesi |
 | [wshobson/agents](https://github.com/wshobson/agents) | ~44k | Claude Code, Codex, Cursor, Copilot | Tek Markdown kaynağından birden fazla agent ortamına derlenen eklenti, skill ve subagent pazarı |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ~44k | Python / Multi-Agent SDK | Yüksek hızlı, multimodal, hafıza ve bilgi tabanı yerleşik çoklu-ajan geliştirme çatısı |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | ~42k | GitHub Copilot, Çoklu Agent | Resmi Copilot talimatları, prompt şablonları, chat modları ve `SKILL.md` koleksiyonu |
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | ~41k | Cursor IDE (`.cursorrules` / `.mdc`) | Dil ve framework bazlı en büyük Cursor kural dosyaları koleksiyonu |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | ~39k | Tüm LLM & Ajanlar | Açık kaynak LLM/ajan gözlemlenebilirlik (tracing), maliyet takibi, prompt yönetimi ve değerlendirme platformu |
 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | ~38k | Claude Code, Cursor, Codex, Antigravity | Resmi ekipler (Vercel, Supabase, Cloudflare vb.) ve topluluktan 1000+ çapraz uyumlu skill |
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | ~37k | Tüm MCP Destekli Agent'lar | Erişilebilirlik ağacı (accessibility tree) üzerinden hızlı ve güvenilir tarayıcı otomasyonu & E2E test |
 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | ~36k+ | Claude Code | Claude Code için hook, slash command, workflow ve eklenti referans listesi |
@@ -85,6 +100,12 @@ Tüm repoların ayrıntılı açıklamaları ve öne çıkan alt skill paketleri
 7. **[Bağlam (Context), Hafıza (Memory) & Token Optimizasyonu](./CATEGORIES.md#7-bağlam-context-hafıza-memory--token-optimizasyonu)** — Continuous learning, `strategic-compact`, Memory Bank ve semantik erişim
 8. **[Harici Araç & MCP Entegrasyonları](./CATEGORIES.md#8-harici-araç--mcp-entegrasyonları)** — GitHub, Playwright, Context7, veritabanları, Slack ve otomasyon sunucuları
 9. **[Startup Ürün Doğrulama, Sentetik Kullanıcı & Çoklu-Persona Testi](./CATEGORIES.md#9-startup-ürün-doğrulama-sentetik-kullanıcı--çoklu-persona-testi)** — Odak grupları (focus groups), kitle simülasyonu ve sentetik kullanıcılarla UX/ürün testi
+10. **[Çoklu-Ajan Orkestrasyon Framework'leri](./CATEGORIES.md#10-çoklu-ajan-orkestrasyon-frameworkleri-multi-agent-frameworks--sdks)** — CrewAI, LangGraph, AutoGen, OpenAI Agents SDK, Google ADK, PydanticAI, Mastra ve Agno
+11. **[Otonom Tarayıcı, Bilgisayar Kullanımı & Web Veri Çıkarma](./CATEGORIES.md#11-otonom-tarayıcı-bilgisayar-kullanımı--web-veri-çıkarma)** — Browser Use, Firecrawl, Crawl4AI, Cua (Computer Use), Stagehand ve Skyvern
+12. **[Otonom Kodlama Ajanları & Güvenli Kod Sandbox'ları](./CATEGORIES.md#12-otonom-kodlama-ajanları--güvenli-kod-sandboxları)** — OpenHands, Cline, Aider, SWE-agent ve E2B bulut sandbox'ları
+13. **[Derin Araştırma & Sektörel Niş Ajanlar](./CATEGORIES.md#13-derin-araştırma--sektörel-niş-ajanlar)** — Hermes Agent, DeerFlow, GPT-Researcher ve finansal analiz/trading ajanları
+14. **[Ajan Değerlendirme, Gözlemlenebilirlik & Korumalar](./CATEGORIES.md#14-ajan-değerlendirme-gözlemlenebilirlik--korumalar)** — Langfuse, Promptfoo, DeepEval, Arize Phoenix ve NeMo Guardrails
+15. **[Sesli, Görsel & Gerçek Zamanlı Ajanlar](./CATEGORIES.md#15-sesli-görsel--gerçek-zamanlı-ajanlar)** — Pipecat ve LiveKit Agents ile düşük gecikmeli sesli/multimodal ajanlar
 
 ---
 

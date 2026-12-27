@@ -1,6 +1,6 @@
 # 📚 Kategori Kataloğu (CATEGORIES)
 
-Bu belge, AI coding agent ekosistemindeki yüksek etkili skill, kural (rule), workflow, hafıza (memory) ve MCP sunucusu repolarını **9 ana mühendislik kategorisinde** detaylandırır. Her girişte desteklenen araçlar, temel odak noktası ve öne çıkan alt skill/modüller yer alır.
+Bu belge, AI coding agent ekosistemindeki yüksek etkili skill, kural (rule), workflow, hafıza (memory), MCP sunucusu ve otonom ajan framework repolarını **15 ana ve niş kategoride** detaylandırır. Her girişte desteklenen araçlar, temel odak noktası ve öne çıkan alt skill/modüller yer alır.
 
 > ⬅️ Ana sayfaya dönmek için: [README.md](./README.md) | 🛠️ Kurulum yolları için: [install-guide.md](./install-guide.md)
 
@@ -17,6 +17,12 @@ Bu belge, AI coding agent ekosistemindeki yüksek etkili skill, kural (rule), wo
 7. [Bağlam (Context), Hafıza (Memory) & Token Optimizasyonu](#7-bağlam-context-hafıza-memory--token-optimizasyonu)
 8. [Harici Araç & MCP Entegrasyonları](#8-harici-araç--mcp-entegrasyonları)
 9. [Startup Ürün Doğrulama, Sentetik Kullanıcı & Çoklu-Persona Testi](#9-startup-ürün-doğrulama-sentetik-kullanıcı--çoklu-persona-testi)
+10. [Çoklu-Ajan Orkestrasyon Framework'leri (Multi-Agent Frameworks & SDKs)](#10-çoklu-ajan-orkestrasyon-frameworkleri-multi-agent-frameworks--sdks)
+11. [Otonom Tarayıcı, Bilgisayar Kullanımı & Web Veri Çıkarma](#11-otonom-tarayıcı-bilgisayar-kullanımı--web-veri-çıkarma)
+12. [Otonom Kodlama Ajanları & Güvenli Kod Sandbox'ları](#12-otonom-kodlama-ajanları--güvenli-kod-sandboxları)
+13. [Derin Araştırma & Sektörel Niş Ajanlar](#13-derin-araştırma--sektörel-niş-ajanlar)
+14. [Ajan Değerlendirme, Gözlemlenebilirlik & Korumalar](#14-ajan-değerlendirme-gözlemlenebilirlik--korumalar)
+15. [Sesli, Görsel & Gerçek Zamanlı Ajanlar](#15-sesli-görsel--gerçek-zamanlı-ajanlar)
 
 ---
 
@@ -74,6 +80,10 @@ Birden fazla disiplini kapsayan resmi skill paketleri, açık `SKILL.md` standar
 ### [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
 - **Desteklenen Araçlar:** Claude Code, Cursor, Gemini CLI, Antigravity, Codex
 - **Açıklama:** Üretim seviyesi mühendislik uygulamalarını, performans optimizasyonlarını ve temiz kod pratiklerini çapraz uyumlu `SKILL.md` paketleri olarak sunan popüler koleksiyon.
+
+### [mattpocock/skills](https://github.com/mattpocock/skills)
+- **Desteklenen Araçlar:** Claude Code, Cursor, Codex, Antigravity
+- **Açıklama:** TypeScript uzmanlığı, "anti-slop" mühendislik disiplini, temiz kod mimarisi ve yapılandırılmış çıktı üretimi üzerine odaklanan, toplulukta en çok yıldızlanan kişisel skill paketlerinden biri.
 
 ### [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 - **Desteklenen Araçlar:** Claude Code
@@ -380,3 +390,156 @@ Startup fikirlerini, landing page'leri, fiyatlandırma sayfalarını ve yeni ür
 - **Öne Çıkan Komutlar:** `/office-hours` (startup problem/çözüm sorgulaması), `/plan-ceo-review` (ürün ve pazar perspektifinden plan baskı testi) ve `/qa` (otomatik tarayıcı kullanıcı testi).
 
 > ⚠️ **Küratör Notu:** Sentetik kullanıcı ve çoklu-persona testleri; bozuk akışları, belirsiz metinleri ve iç çelişkileri hızla yakalamak için mükemmeldir ancak gerçek müşteri görüşmelerinin (customer discovery) yerini tek başına tutmaz. Paralel persona sayısını artırırken token/maliyet sınırını kontrol altında tutmanız önerilir.
+
+---
+
+## 10. Çoklu-Ajan Orkestrasyon Framework'leri (Multi-Agent Frameworks & SDKs)
+
+Hazır bir IDE ajanına skill eklemek yerine, sıfırdan kendi uygulamanızın içinde rol tabanlı otonom ajan ekipleri ve deterministik iş akışları inşa etmenizi sağlayan çekirdek framework ve SDK'lar.
+
+### [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
+- **Dil / Ekosistem:** Python (MIT)
+- **Açıklama:** Rol dağılımlı otonom ajan ekiplerini (`Crews`) ve olay güdümlü deterministik iş akışlarını (`Flows`) tek çatıda birleştiren en popüler çoklu-ajan orkestrasyon framework'lerinden biri.
+- **Öne Çıkan Özellikler:** `expected_output` çıktı sözleşmeleri, `@start()`/`@listen()` akış kontrolü, Human-in-the-Loop (HITL) onay kapıları ve yerel/uzak `MCPServerAdapter` desteği.
+
+### [microsoft/autogen](https://github.com/microsoft/autogen)
+- **Dil / Ekosistem:** Python, .NET
+- **Açıklama:** Microsoft Research'ün olay güdümlü (event-driven), dağıtık çoklu-ajan iletişim ve görev yürütme çatısı. Kod yürütme, ajanlar arası tartışma ve görsel stüdyo (`AutoGen Studio`) desteği sunar.
+
+### [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
+- **Dil / Ekosistem:** Python, TypeScript
+- **Açıklama:** Durumlu (stateful) ve döngüsel grafik (graph) mimarisiyle uzun soluklu, kontrol edilebilir üretim seviyesi ajanlar geliştirmek için standart haline gelmiş orkestrasyon kütüphanesi.
+- **Öne Çıkan Özellikler:** Zaman yolculuğu (time-travel debugging), kalıcı checkpoint'ler, akış (streaming) ve insan onayı duraklatmaları.
+
+### [agno-agi/agno](https://github.com/agno-agi/agno)
+- **Dil / Ekosistem:** Python
+- **Açıklama:** Çok düşük bellek ve başlatma gecikmesiyle multimodal (metin, görsel, ses, video) ajanlar, hafıza, bilgi tabanı (RAG) ve çoklu-ajan takımları oluşturmaya odaklanan modern SDK.
+
+### [openai/openai-agents-python](https://github.com/openai/openai-agents-python)
+- **Dil / Ekosistem:** Python
+- **Açıklama:** OpenAI'nin hafif, üretim odaklı resmi çoklu-ajan SDK'sı. Ajanlar arası görev devri (`handoffs`), girdi/çıktı korumaları (`guardrails`), dahili izleme (tracing) ve MCP desteği sunar.
+
+### [mastra-ai/mastra](https://github.com/mastra-ai/mastra)
+- **Dil / Ekosistem:** TypeScript / Node.js
+- **Açıklama:** TypeScript geliştiricileri için tasarlanmış tam kapsamlı AI ajan framework'ü. İş akışları (workflows), hafıza, RAG, değerlendirme (evals) ve MCP entegrasyonunu tek pakette sunar.
+
+### [google/adk-python](https://github.com/google/adk-python)
+- **Dil / Ekosistem:** Python (Google Agent Development Kit)
+- **Açıklama:** Google'ın kod-öncelikli (code-first) ajan geliştirme kiti. Hiyerarşik çoklu-ajan orkestrasyonu, çift yönlü ses/video akışı, yerleşik değerlendirme ve MCP/A2A (Agent-to-Agent) protokol desteğine sahiptir.
+
+### [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)
+- **Dil / Ekosistem:** Python
+- **Açıklama:** Pydantic ekibi tarafından geliştirilen, katı tip güvenliği (type-safe) ve yapılandırılmış çıktı doğrulaması üzerine kurulu modern Python ajan framework'ü.
+
+---
+
+## 11. Otonom Tarayıcı, Bilgisayar Kullanımı & Web Veri Çıkarma
+
+Ajanların gerçek web tarayıcılarını tıklayıp form doldurmasını, masaüstü işletim sistemlerini kontrol etmesini ve web sayfalarını temiz LLM verisine dönüştürmesini sağlayan araçlar.
+
+### [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+- **Desteklenen Araçlar:** REST API, Python/TS SDK, MCP
+- **Açıklama:** Dinamik JavaScript sitelerini tarayıp LLM'ler ve ajanlar için tertemiz Markdown veya şema-uyumlu JSON verisine dönüştüren sektör standardı web veri motoru.
+
+### [browser-use/browser-use](https://github.com/browser-use/browser-use)
+- **Desteklenen Araçlar:** Python / Playwright Tabanlı Tarayıcı Ajanı
+- **Açıklama:** Herhangi bir LLM'i DOM + görsel farkındalıkla gerçek bir tarayıcıya bağlayarak form doldurma, rezervasyon, veri toplama ve çok adımlı web otomasyonu yapmasını sağlar.
+
+### [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)
+- **Desteklenen Araçlar:** Python / Açık Kaynak Crawler
+- **Açıklama:** Tamamen yerel çalışabilen, yüksek hızlı ve düşük maliyetli LLM-dostu web tarama, içerik temizleme ve yapılandırılmış veri çıkarma aracı.
+
+### [trycua/cua](https://github.com/trycua/cua)
+- **Desteklenen Araçlar:** macOS / Linux Sanal Makineleri (Computer-Use Agents)
+- **Açıklama:** Ajanların yalnızca tarayıcıyı değil, izole sanal makineler içinde tüm masaüstü işletim sistemini (fare, klavye, yerel uygulamalar) güvenli şekilde kullanabilmesi için açık kaynak **Computer-Use Agent (CUA)** altyapısı.
+
+### [browserbase/stagehand](https://github.com/browserbase/stagehand) & [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)
+- **Açıklama:** `stagehand`, Playwright kodu ile doğal dil ajan komutlarını (`act`, `extract`, `observe`) harmanlayan hibrit tarayıcı SDK'sıdır. `Skyvern` ise görsel + LLM tabanlı, kırılgan CSS seçicilerine bağımlı olmadan karmaşık kurumsal web iş akışlarını (fatura, form, MFA) otomatikleştirir.
+
+---
+
+## 12. Otonom Kodlama Ajanları & Güvenli Kod Sandbox'ları
+
+Sadece yardımcı öneri vermekle kalmayıp bağımsız terminal, dosya sistemi ve izole bulut ortamlarında yazılım geliştiren otonom mühendislik ajanları ve sandbox motorları.
+
+### [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands)
+- **Desteklenen Araçlar:** Docker Sandbox / Web UI / CLI
+- **Açıklama:** Eski adıyla OpenDevin. Issue çözme, kod yazma, komut çalıştırma, tarayıcı testi ve Pull Request oluşturma süreçlerini izole konteynerlerde otonom yürüten açık kaynak yazılım mühendisliği platformu.
+
+### [cline/cline](https://github.com/cline/cline)
+- **Desteklenen Araçlar:** VS Code / MCP
+- **Açıklama:** Her kritik adımda kullanıcı onayı alarak dosya düzenleyen, terminal komutu çalıştıran, tarayıcı açan ve MCP sunucularına bağlanan en popüler açık kaynak IDE kodlama ajanı.
+
+### [Aider-AI/aider](https://github.com/Aider-AI/aider)
+- **Desteklenen Araçlar:** Terminal / Git
+- **Açıklama:** Repo haritası (repository map), otomatik Git commit ve lint/test doğrulama döngüsüyle neredeyse tüm yerel ve bulut LLM'lerle çalışan köklü terminal pair-programming aracı.
+
+### [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent)
+- **Desteklenen Araçlar:** CLI / GitHub Issues
+- **Açıklama:** Princeton NLP ekibinin geliştirdiği; GitHub depolarındaki gerçek bug ve issue'ları otomatik teşhis edip yama (patch) üreten araştırma ve üretim odaklı SWE ajanı.
+
+### [e2b-dev/e2b](https://github.com/e2b-dev/e2b)
+- **Desteklenen Araçlar:** Python / TypeScript SDK (Cloud Sandboxes)
+- **Açıklama:** AI ajanlarının ürettiği güvenilmeyen kodu (Python, Node.js, bash vb.) milisaniyeler içinde açılan izole Firecracker microVM sandbox'larında güvenle çalıştırmasını sağlayan altyapı.
+
+---
+
+## 13. Derin Araştırma & Sektörel Niş Ajanlar
+
+Çok kaynaklı akademik/teknik derin araştırma (Deep Research) yapan ve finans/piyasa analizi gibi spesifik dikey alanlara odaklanan niş açık kaynak ajan sistemleri.
+
+### [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+- **Desteklenen Araçlar:** Çoklu Model / MCP / CLI
+- **Açıklama:** Web araması, MCP araçları ve sürekli yerel öğrenme (continuous learning) mekanizmalarını birleştirerek kaynak-doğrulamalı araştırma ve görev yürütme sağlayan uyarlanabilir ajan çatısı.
+
+### [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
+- **Desteklenen Araçlar:** Python / Çoklu-Ajan Finansal Çerçeve
+- **Açıklama:** Gerçek bir yatırım şirketini simüle eden (Temel Analist, Teknik Analist, Haber/Duyarlılık Analisti, Risk Yöneticisi ve Trader ajanları) açık kaynak finansal analiz ve piyasa simülasyonu framework'ü.
+
+### [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
+- **Desteklenen Araçlar:** Python / LangGraph / MCP
+- **Açıklama:** ByteDance tarafından açık kaynak olarak yayınlanan; web araması, kod yürütme sandbox'ı, alt-ajan koordinasyonu ve uzun rapor/podcast üretimi yapabilen derin araştırma (Deep Research) süper-ajan çatısı.
+
+### [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher)
+- **Desteklenen Araçlar:** Python / Web UI / API
+- **Açıklama:** Paralel planlama ve kaynak doğrulama ajanlarıyla yerel belgeler ve web üzerinde kapsamlı, atıflı (cited) araştırma raporları üreten otonom araştırma ajanı.
+
+---
+
+## 14. Ajan Değerlendirme, Gözlemlenebilirlik & Korumalar
+
+Üretimdeki AI ajanlarının halüsinasyonlarını, gecikmesini, token maliyetini, araç çağırma isabetini ve güvenlik sınırlarını ölçen araçlar.
+
+### [langfuse/langfuse](https://github.com/langfuse/langfuse)
+- **Desteklenen Araçlar:** Python, TypeScript, OpenTelemetry, CrewAI/LangGraph/MCP
+- **Açıklama:** Açık kaynak LLM ve ajan mühendisliği platformu. Çok adımlı ajan izleme (tracing), maliyet/gecikme analizi, prompt versiyonlama ve değerlendirme veri setleri sunar.
+
+### [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)
+- **Desteklenen Araçlar:** CLI / CI-CD
+- **Açıklama:** Prompt, RAG ve ajan çıktılarını otomatik test eden; ayrıca **AI Red-Teaming** (prompt injection, jailbreak, veri sızıntısı) taramalarıyla güvenlik açığı yakalayan açık kaynak değerlendirme aracı.
+
+### [confident-ai/deepeval](https://github.com/confident-ai/deepeval)
+- **Desteklenen Araçlar:** Python (`pytest` uyumlu)
+- **Açıklama:** LLM ve ajanlar için birim test (unit testing) çatısı. Araç çağırma doğruluğu, görev tamamlama, halüsinasyon ve RAG sadakati (faithfulness) gibi 14+ hazır metrik sunar.
+
+### [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix)
+- **Desteklenen Araçlar:** Python, OpenTelemetry
+- **Açıklama:** Ajan adımlarını, gömme (embedding) kümelerini ve RAG geri çağırma kalitesini görsel olarak analiz eden açık kaynak gözlemlenebilirlik (observability) aracı.
+
+### [NVIDIA/NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)
+- **Desteklenen Araçlar:** Python / Colang
+- **Açıklama:** Ajanların konu dışına çıkmasını, tehlikeli araç çağrıları yapmasını veya yasaklı içerik/PII sızdırmasını önleyen programlanabilir güvenlik katmanı (guardrails).
+
+---
+
+## 15. Sesli, Görsel & Gerçek Zamanlı Ajanlar
+
+Telefon görüşmesi, canlı müşteri desteği, toplantı asistanı veya video akışı gibi milisaniye gecikme gerektiren gerçek zamanlı multimodal ajan altyapıları.
+
+### [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)
+- **Desteklenen Araçlar:** Python / WebRTC / WebSocket
+- **Açıklama:** Ses tanıma (STT), LLM, ses sentezi (TTS), söz kesme (barge-in) ve görsel akışı düşük gecikmeli boru hatlarında birleştiren lider açık kaynak sesli & multimodal ajan framework'ü.
+
+### [livekit/agents](https://github.com/livekit/agents)
+- **Desteklenen Araçlar:** Python, Node.js / WebRTC
+- **Açıklama:** LiveKit altyapısı üzerinde gerçek zamanlı sesli ve görüntülü AI ajanları (telefon/SIP entegrasyonu, çoklu konuşmacı, gerçek zamanlı araç çağırma) geliştirmeye yarayan açık kaynak SDK.
