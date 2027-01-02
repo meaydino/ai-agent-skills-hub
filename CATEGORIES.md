@@ -227,6 +227,10 @@ TypeScript, Node.js, NestJS, Prisma, PostgreSQL, Supabase, Docker ve bulut altya
 
 React, Next.js, Tailwind CSS, bileşen kütüphaneleri, 3D WebGL (Three.js) sahneleri ve mimari diyagram üretimine odaklanan skill ve MCP araçları.
 
+### [fibonacci-color-palette (Yerel Skill)](./skills/fibonacci-color-palette/SKILL.md)
+- **Desteklenen Araçlar:** Antigravity, Claude Code, Cursor, Gemini CLI, Codex (`SKILL.md` standardı)
+- **Açıklama:** Tek bir marka renginden (Hue `H°`) HSB renk uzayında Fibonacci sayıları (`5, 55, 89, 100`) ve `+144°` altın açı dönüşüyle uyumlu açık/koyu tema ve tek odaklı CTA vurgu paleti üreten yerel tasarım skill'i.
+
 ### [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
 - **Desteklenen Araçlar:** Claude Code, Cursor, Antigravity, Codex (`npx skills add vercel-labs/agent-skills`)
 - **Açıklama:** Vercel mühendislik ekibinin React ve Next.js için yayınladığı resmi performans ve tasarım skill'leri.
